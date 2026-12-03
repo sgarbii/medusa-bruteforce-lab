@@ -52,9 +52,9 @@ and from the real network.
 
 ```
 ┌──────────────────────┐        Host-Only network        ┌────────────────────────────┐
-│      Kali Linux       │  192.168.56.x (isolated)        │      Metasploitable 2       │
-│   (attacker)          │ ──────────────────────────────► │   (target) 192.168.56.101   │
-│  Medusa / Nmap / ...  │                                 │   FTP · DVWA · SMB · ...     │
+│      Kali Linux      │  192.168.56.x (isolated)        │      Metasploitable 2      │
+│   (attacker)         │ ──────────────────────────────► │   (target) 192.168.56.101  │
+│  Medusa / Nmap / ... │                                 │   FTP · DVWA · SMB · ...   │
 └──────────────────────┘                                 └────────────────────────────┘
 ```
 
